@@ -1,0 +1,24 @@
+# Local environments and Python caches
+.venv*/
+venv/
+__pycache__/
+*.py[cod]
+.pytest_cache/
+.ruff_cache/
+.coverage
+htmlcov/
+
+# Local backups and development tools
+.backup/
+.github/modernize/.runtime/
+.vscode/
+.idea/
+*.log
+*.tmp
+Thumbs.db
+Desktop.ini
+
+# Generated distributions
+build/
+dist/
+*.egg-info/

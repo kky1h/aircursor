@@ -1,0 +1,5 @@
+# Tested with 64-bit Python 3.13 on Windows.
+mediapipe==1.0.1
+numpy==2.5.3
+opencv-contrib-python==5.0.0.93
+PySide6-Essentials==6.12.1

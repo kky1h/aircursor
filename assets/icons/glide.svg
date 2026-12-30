@@ -1,0 +1,29 @@
+<svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="384" height="384" viewBox="0 0 384 384">
+  <defs>
+    <linearGradient id="blue" gradientUnits="userSpaceOnUse" x1="130" y1="365" x2="222" y2="61">
+      <stop stop-color="#35618e"/>
+      <stop offset=".48" stop-color="#679fc7"/>
+      <stop offset="1" stop-color="#afe0fa"/>
+    </linearGradient>
+    <radialGradient id="violet" gradientUnits="userSpaceOnUse" cx="344" cy="136" r="203">
+      <stop stop-color="#ad8dc3"/>
+      <stop offset=".44" stop-color="#a68ec6" stop-opacity=".7"/>
+      <stop offset="1" stop-color="#9989c6" stop-opacity="0"/>
+    </radialGradient>
+    <path id="pointer" fill-rule="evenodd" d="
+      M126 113
+      C202 113 232 108 267 54
+      C281 32 297 22 318 22
+      C348 22 371 41 371 68
+      C371 92 355 106 332 116
+      C268 145 256 179 244 249
+      C233 315 191 362 126 362
+      C63 362 13 308 13 240
+      C13 170 63 113 126 113 Z
+      M184 241
+      A58 58 0 1 1 68 241
+      A58 58 0 1 1 184 241 Z"/>
+  </defs>
+  <use xlink:href="#pointer" fill="url(#blue)"/>
+  <use xlink:href="#pointer" fill="url(#violet)"/>
+</svg>

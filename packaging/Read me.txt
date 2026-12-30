@@ -1,0 +1,38 @@
+AirCursor
+
+Extract the AirCursor folder to your preferred location. Keep all files
+inside the folder and avoid moving or modifying them, especially the
+_internal subfolder.
+
+Run AirCursor.exe. Windows may display a security warning since the
+application does not have a verified publisher.
+
+The first launch might take a little longer than usual. If the application
+window doesn't appear, check the system tray in the bottom right corner
+of your taskbar. Once opened, visit the Info page for a full guide on how
+to use AirCursor.
+
+I made AirCursor for situations where using a mouse isn't convenient,
+such as when your hands are dirty or you're sitting too far away from
+your desk. It's also fun to use even when you have a mouse nearby.
+
+Keep in mind that closing the window leaves AirCursor running in the
+background by default, which may result in accidental inputs if the camera
+is on. You can disable this behavior in Settings.
+
+I recommend going through the settings to customize how the pointer
+responds to your hand movements, choose your primary hand, and assign
+clicking functionality to your secondary hand.
+
+If you run into any issues or have suggestions, feel free to reach out.
+When reporting an issue, please include as much detail as possible.
+
+https://aykharutyunyan.com/
+hyanhayk11@gmail.com
+
+MediaPipe processes camera images on your computer. Its privacy notice
+explains what usage and performance data it sends to Google. You'll find
+it in licenses\mediapipe\licenses\NOTICE.
+
+AirCursor's license is in LICENSE. Third-party notices are in the
+licenses and _internal\assets\webxr folders.
